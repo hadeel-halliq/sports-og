@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  font-family: "Almarai", sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+@theme  {
+  --color-primary: #fff;
+  --color-secondary: rgba(0, 0, 0, 1);
+  --color-orange: rgba(245, 132, 4, 1);
+  --breakpoint-custom: 860px;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
