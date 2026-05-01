@@ -4,7 +4,7 @@ import AppRoutes from './routes/AppRoutes'
 const App = () => {
   return (
     <div>
-      <BrowserRouter>
+      <BrowserRouter basename="/sports-og">
           <AppRoutes />
       </BrowserRouter>
     </div>
